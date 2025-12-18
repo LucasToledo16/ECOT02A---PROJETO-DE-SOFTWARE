@@ -1,0 +1,494 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="86cm" height="61cm" viewBox="-594 -795 1712 1216" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <rect style="fill: #ffffff" x="-43.975" y="-180.023" width="110.1" height="44"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-43.975" y="-180.023" width="110.1" height="44"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="11.075" y="-164.823">&lt;&lt;abstract&gt;&gt;</text>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="11.075" y="-144.023">Personagem</text>
+    <rect style="fill: #ffffff" x="-43.975" y="-136.023" width="110.1" height="68"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-43.975" y="-136.023" width="110.1" height="68"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-40.975" y="-122.823">-nome: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-40.975" y="-106.823">-idade: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-40.975" y="-90.8232">-vila: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-40.975" y="-74.8232">-sexo: String</text>
+    <rect style="fill: #ffffff" x="-43.975" y="-68.0232" width="110.1" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-43.975" y="-68.0232" width="110.1" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-40.975" y="-54.8232">+atacar()</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-40.975" y="-38.8232">+defender()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="83.017" y="14.46" width="148.6" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="83.017" y="14.46" width="148.6" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="157.317" y="34.46">Ninja</text>
+    <rect style="fill: #ffffff" x="83.017" y="42.46" width="148.6" height="52"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="83.017" y="42.46" width="148.6" height="52"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="86.017" y="55.66">-nivelChakra: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="86.017" y="71.66">-rank: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="86.017" y="87.66">-armamento: String</text>
+    <rect style="fill: #ffffff" x="83.017" y="94.46" width="148.6" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="83.017" y="94.46" width="148.6" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="86.017" y="107.66">+usarJutsu()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="266.334" y="347.74" width="164" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="266.334" y="347.74" width="164" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="348.334" y="367.74">Jinchuriki </text>
+    <rect style="fill: #ffffff" x="266.334" y="375.74" width="164" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="266.334" y="375.74" width="164" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="269.334" y="388.94">-Caldas: int</text>
+    <rect style="fill: #ffffff" x="266.334" y="395.74" width="164" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="266.334" y="395.74" width="164" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="269.334" y="408.94">+ativarModoBestial()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="21.5131" y="-793.088" width="148.6" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="21.5131" y="-793.088" width="148.6" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="95.8131" y="-773.088">Time</text>
+    <rect style="fill: #ffffff" x="21.5131" y="-765.088" width="148.6" height="52"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="21.5131" y="-765.088" width="148.6" height="52"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="24.5131" y="-751.888">-integrantes: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="24.5131" y="-735.888">-numeroTime: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="24.5131" y="-719.888">-lider: String</text>
+    <rect style="fill: #ffffff" x="21.5131" y="-713.088" width="148.6" height="52"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="21.5131" y="-713.088" width="148.6" height="52"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="24.5131" y="-699.888">+adicionarMembro()</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="24.5131" y="-683.888">+missao()</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="24.5131" y="-667.888">+ordem(): String</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="516.231" y="347.741" width="110.1" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="516.231" y="347.741" width="110.1" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="571.281" y="367.741">Biju</text>
+    <rect style="fill: #ffffff" x="516.231" y="375.741" width="110.1" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="516.231" y="375.741" width="110.1" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="519.231" y="388.941">-nome: String</text>
+    <rect style="fill: #ffffff" x="516.231" y="395.741" width="110.1" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="516.231" y="395.741" width="110.1" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="519.231" y="408.941">+modoBesta()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="262.765" y="-368.708" width="102.4" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="262.765" y="-368.708" width="102.4" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="313.965" y="-348.708">Sensei</text>
+    <rect style="fill: #ffffff" x="262.765" y="-340.708" width="102.4" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="262.765" y="-340.708" width="102.4" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="265.765" y="-327.508">-alunos: int</text>
+    <rect style="fill: #ffffff" x="262.765" y="-320.708" width="102.4" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="262.765" y="-320.708" width="102.4" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="265.765" y="-307.508">+Ensinar()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-331.059" y="-781.343" width="133.2" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-331.059" y="-781.343" width="133.2" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="-264.459" y="-761.343">Aldeia</text>
+    <rect style="fill: #ffffff" x="-331.059" y="-753.343" width="133.2" height="68"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-331.059" y="-753.343" width="133.2" height="68"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-328.059" y="-740.143">-nome: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-328.059" y="-724.143">-Populacao: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-328.059" y="-708.143">-pais: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-328.059" y="-692.143">-lider: String</text>
+    <rect style="fill: #ffffff" x="-331.059" y="-685.343" width="133.2" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-331.059" y="-685.343" width="133.2" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-328.059" y="-672.143">+ordem(): String</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-210.701" y="22.1424" width="117.8" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-210.701" y="22.1424" width="117.8" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="-151.801" y="42.1424">Samurai</text>
+    <rect style="fill: #ffffff" x="-210.701" y="50.1424" width="117.8" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-210.701" y="50.1424" width="117.8" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-207.701" y="63.3424">-armadura: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-207.701" y="79.3424">-Arma: String</text>
+    <rect style="fill: #ffffff" x="-210.701" y="86.1424" width="117.8" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-210.701" y="86.1424" width="117.8" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-592.899" y="-758.846" width="156.3" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-592.899" y="-758.846" width="156.3" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="-514.749" y="-738.846">Cla</text>
+    <rect style="fill: #ffffff" x="-592.899" y="-730.846" width="156.3" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-592.899" y="-730.846" width="156.3" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-589.899" y="-717.646">-nome: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-589.899" y="-701.646">-habilidade: String</text>
+    <rect style="fill: #ffffff" x="-592.899" y="-694.846" width="156.3" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-592.899" y="-694.846" width="156.3" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="474.991" y="-21.8423" width="156.3" height="44"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="474.991" y="-21.8423" width="156.3" height="44"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="553.141" y="-6.64227">&lt;&lt;abstract&gt;&gt;</text>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="553.141" y="14.1577">Jutsu</text>
+    <rect style="fill: #ffffff" x="474.991" y="22.1577" width="156.3" height="116"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="474.991" y="22.1577" width="156.3" height="116"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="477.991" y="35.3577">-proibido: booelan</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="477.991" y="51.3577">-rank: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="477.991" y="67.3577">-dano: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="477.991" y="83.3577">-cura: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="477.991" y="99.3577">-efeito: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="477.991" y="115.358">-consumoChakra: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="477.991" y="131.358">-nome: String</text>
+    <rect style="fill: #ffffff" x="474.991" y="138.158" width="156.3" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="474.991" y="138.158" width="156.3" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="477.991" y="151.358">+Executar()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="489.942" y="-170.962" width="140.9" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="489.942" y="-170.962" width="140.9" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="560.392" y="-150.962">Elemento</text>
+    <rect style="fill: #ffffff" x="489.942" y="-142.962" width="140.9" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="489.942" y="-142.962" width="140.9" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="492.942" y="-129.762">-tipo: String</text>
+    <rect style="fill: #ffffff" x="489.942" y="-122.962" width="140.9" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="489.942" y="-122.962" width="140.9" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="492.942" y="-109.762">+ativarElemento()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="924.997" y="-132.057" width="187.1" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="924.997" y="-132.057" width="187.1" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1018.55" y="-112.057">Taijustu</text>
+    <rect style="fill: #ffffff" x="924.997" y="-104.057" width="187.1" height="52"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="924.997" y="-104.057" width="187.1" height="52"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="927.997" y="-90.8572">-forcaFisica: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="927.997" y="-74.8572">-velocidade: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="927.997" y="-58.8572">-riscoAutoDano: booelan</text>
+    <rect style="fill: #ffffff" x="924.997" y="-52.0572" width="187.1" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="924.997" y="-52.0572" width="187.1" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="927.997" y="-38.8572">+executarTaijustu()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="929.183" y="92.5891" width="187.1" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="929.183" y="92.5891" width="187.1" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1022.73" y="112.589">Genjustu</text>
+    <rect style="fill: #ffffff" x="929.183" y="120.589" width="187.1" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="929.183" y="120.589" width="187.1" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="932.183" y="133.789">-sentidoAfetado: String</text>
+    <rect style="fill: #ffffff" x="929.183" y="140.589" width="187.1" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="929.183" y="140.589" width="187.1" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="932.183" y="153.789">+executarGenjutsu()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="927.067" y="-9.44186" width="171.7" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="927.067" y="-9.44186" width="171.7" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1012.92" y="10.5581">Ninjustu</text>
+    <rect style="fill: #ffffff" x="927.067" y="18.5581" width="171.7" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="927.067" y="18.5581" width="171.7" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="930.067" y="31.7581">-alcance: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="930.067" y="47.7581">-tempoPreparo: String</text>
+    <rect style="fill: #ffffff" x="927.067" y="54.5581" width="171.7" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="927.067" y="54.5581" width="171.7" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="930.067" y="67.7581">+executarNinjutsu()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-213.491" y="130.937" width="140.9" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-213.491" y="130.937" width="140.9" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="-143.041" y="150.937">Invocacao</text>
+    <rect style="fill: #ffffff" x="-213.491" y="158.937" width="140.9" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-213.491" y="158.937" width="140.9" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-210.491" y="172.137">-criatura: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-210.491" y="188.137">-duracao: int</text>
+    <rect style="fill: #ffffff" x="-213.491" y="194.937" width="140.9" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-213.491" y="194.937" width="140.9" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-210.491" y="208.137">+Invocar()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="929.507" y="184.538" width="164" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="929.507" y="184.538" width="164" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1011.51" y="204.538">Doujutsu</text>
+    <rect style="fill: #ffffff" x="929.507" y="212.538" width="164" height="52"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="929.507" y="212.538" width="164" height="52"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="932.507" y="225.738">-tipo: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="932.507" y="241.738">-habilidade: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="932.507" y="257.738">-kekegenkai: booelan</text>
+    <rect style="fill: #ffffff" x="929.507" y="264.538" width="164" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="929.507" y="264.538" width="164" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="932.507" y="277.738">+executarDoujutsu()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-160.979" y="-762.838" width="156.3" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-160.979" y="-762.838" width="156.3" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="-82.8293" y="-742.838">Missao</text>
+    <rect style="fill: #ffffff" x="-160.979" y="-734.838" width="156.3" height="52"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-160.979" y="-734.838" width="156.3" height="52"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-157.979" y="-721.638">-rank: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-157.979" y="-705.638">-descricao: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-157.979" y="-689.638">-recompensa: String</text>
+    <rect style="fill: #ffffff" x="-160.979" y="-682.838" width="156.3" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-160.979" y="-682.838" width="156.3" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-157.979" y="-669.638">+ordem(): String</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-541.596" y="-465.109" width="187.1" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-541.596" y="-465.109" width="187.1" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="-448.046" y="-445.109">Batalha</text>
+    <rect style="fill: #ffffff" x="-541.596" y="-437.109" width="187.1" height="84"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-541.596" y="-437.109" width="187.1" height="84"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-538.596" y="-423.909">-duracao: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-538.596" y="-407.909">-nome: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-538.596" y="-391.909">-vilaEnvolvidas: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-538.596" y="-375.909">-objetivo: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-538.596" y="-359.909">-local: String</text>
+    <rect style="fill: #ffffff" x="-541.596" y="-353.109" width="187.1" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-541.596" y="-353.109" width="187.1" height="8"/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="11.075,-12.7779 11.075,3.05969 -151.801,3.05969 -151.801,21.1334 "/>
+    <polygon style="fill: #ffffff" points="19.075,-12.7779 11.075,-28.7779 3.07497,-12.7779 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="19.075,-12.7779 11.075,-28.7779 3.07497,-12.7779 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="11.075,-12.7834 11.075,2.79297 157.317,2.79297 157.317,13.4823 "/>
+    <polygon style="fill: #ffffff" points="19.075,-12.7834 11.075,-28.7834 3.07497,-12.7834 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="19.075,-12.7834 11.075,-28.7834 3.07497,-12.7834 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="650.536,68.1577 788.401,68.1577 788.401,234.538 928.502,234.538 "/>
+    <polygon style="fill: #ffffff" points="650.536,60.1577 634.536,68.1577 650.536,76.1577 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="650.536,60.1577 634.536,68.1577 650.536,76.1577 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="650.536,68.1577 786.146,68.1577 786.146,-82.0572 923.992,-82.0572 "/>
+    <polygon style="fill: #ffffff" points="650.536,60.1577 634.536,68.1577 650.536,76.1577 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="650.536,60.1577 634.536,68.1577 650.536,76.1577 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="650.536,68.1577 788.239,68.1577 788.239,126.589 928.178,126.589 "/>
+    <polygon style="fill: #ffffff" points="650.536,60.1577 634.536,68.1577 650.536,76.1577 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="650.536,60.1577 634.536,68.1577 650.536,76.1577 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="650.536,68.1577 787.181,68.1577 787.181,32.5581 926.062,32.5581 "/>
+    <polygon style="fill: #ffffff" points="650.536,60.1577 634.536,68.1577 650.536,76.1577 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="650.536,60.1577 634.536,68.1577 650.536,76.1577 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="157.317,140.638 157.317,238.099 348.334,238.099 348.334,346.732 "/>
+    <polygon style="fill: #ffffff" points="157.317,115.466 162.117,129.466 157.317,143.466 152.517,129.466 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="157.317,115.466 162.117,129.466 157.317,143.466 152.517,129.466 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="252.826" y="234.099"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="168.317" y="127.466"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="352.334" y="342.732"></text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 8; stroke: #000000" points="431.34,381.74 469.282,381.74 469.282,381.741 508.519,381.741 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="495.872,386.741 511.872,381.741 495.872,376.741 "/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-506.959" y="-261.918" width="140.9" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-506.959" y="-261.918" width="140.9" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="-436.509" y="-241.918">Organizacao</text>
+    <rect style="fill: #ffffff" x="-506.959" y="-233.918" width="140.9" height="68"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-506.959" y="-233.918" width="140.9" height="68"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-503.959" y="-220.718">-nome: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-503.959" y="-204.718">-objetivo: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-503.959" y="-188.718">-membros: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-503.959" y="-172.718">-lider: String</text>
+    <rect style="fill: #ffffff" x="-506.959" y="-165.918" width="140.9" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-506.959" y="-165.918" width="140.9" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-516.557" y="-57.4113" width="164" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-516.557" y="-57.4113" width="164" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="-434.557" y="-37.4113">Artefato</text>
+    <rect style="fill: #ffffff" x="-516.557" y="-29.4113" width="164" height="84"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-516.557" y="-29.4113" width="164" height="84"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-513.557" y="-16.2113">-tipo: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-513.557" y="-0.211295">-raridade: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-513.557" y="15.7887">-proibido: boolean</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-513.557" y="31.7887">-habilidade: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-513.557" y="47.7887">-localizacao: String</text>
+    <rect style="fill: #ffffff" x="-516.557" y="54.5887" width="164" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-516.557" y="54.5887" width="164" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="65.7743" y="346.799" width="179.4" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="65.7743" y="346.799" width="179.4" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="155.474" y="366.799">Ambu</text>
+    <rect style="fill: #ffffff" x="65.7743" y="374.799" width="179.4" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="65.7743" y="374.799" width="179.4" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="68.2743" y="387.999">-mascara: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="68.2743" y="403.999">-especialidade: String</text>
+    <rect style="fill: #ffffff" x="65.7743" y="410.799" width="179.4" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="65.7743" y="410.799" width="179.4" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-163.852" y="349.288" width="210.2" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="-163.852" y="349.288" width="210.2" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="-58.7524" y="369.288">Sensorial </text>
+    <rect style="fill: #ffffff" x="-163.852" y="377.288" width="210.2" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="-163.852" y="377.288" width="210.2" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-161.352" y="390.488">-alcanceSensoriamento: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-161.352" y="406.488">-precisaoDeteccao: int</text>
+    <rect style="fill: #ffffff" x="-163.852" y="413.288" width="210.2" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="-163.852" y="413.288" width="210.2" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-395.788" y="348.786" width="210.2" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="-395.788" y="348.786" width="210.2" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="-290.688" y="368.786">Espadachim</text>
+    <rect style="fill: #ffffff" x="-395.788" y="376.786" width="210.2" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="-395.788" y="376.786" width="210.2" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-393.288" y="389.986">-tipoEspada: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-393.288" y="405.986">-tecnicaEspadachim: String</text>
+    <rect style="fill: #ffffff" x="-395.788" y="412.786" width="210.2" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="-395.788" y="412.786" width="210.2" height="8"/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="157.317,133.702 157.317,240.123 -58.7524,240.123 -58.7524,348.779 "/>
+    <polygon style="fill: #ffffff" points="165.317,133.702 157.317,117.702 149.317,133.702 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="165.317,133.702 157.317,117.702 149.317,133.702 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="157.317,133.702 157.317,239.872 -290.688,239.872 -290.688,348.277 "/>
+    <polygon style="fill: #ffffff" points="165.317,133.702 157.317,117.702 149.317,133.702 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="165.317,133.702 157.317,117.702 149.317,133.702 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="157.317,133.702 157.317,238.878 155.474,238.878 155.474,346.29 "/>
+    <polygon style="fill: #ffffff" points="165.317,133.702 157.317,117.702 149.317,133.702 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="165.317,133.702 157.317,117.702 149.317,133.702 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="257.798,64.46 352.804,64.46 352.804,68.1577 469.509,68.1577 "/>
+    <polygon style="fill: #ffffff" points="232.626,64.46 246.626,59.66 260.626,64.46 246.626,69.26 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="232.626,64.46 246.626,59.66 260.626,64.46 246.626,69.26 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="455.745,76.1577 471.745,68.1577 455.745,60.1577 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="354.804" y="62.3089"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="264.626" y="60.46"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="453.981" y="64.1577"> contem</text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="453.981" y="80.1577">*</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="619.624,-472.205 725.724,-472.205 737.724,-460.205 737.724,-422.205 619.624,-422.205 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="619.624,-472.205 725.724,-472.205 737.724,-460.205 737.724,-422.205 619.624,-422.205 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 0.5; stroke: #000000" points="725.724,-472.205 725.724,-460.205 737.724,-460.205 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="626.124" y="-449.055">
+      <tspan x="626.124" y="-449.055">Padrão Ponte </tspan>
+      <tspan x="626.124" y="-433.055">Ninja X Jutsu</tspan>
+    </text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="560.392,-76.7821 560.392,-55.4008 553.141,-55.4008 553.141,-22.8478 "/>
+    <polygon style="fill: #ffffff" points="560.392,-101.954 565.192,-87.9537 560.392,-73.9537 555.592,-87.9537 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="560.392,-101.954 565.192,-87.9537 560.392,-73.9537 555.592,-87.9537 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="556.766" y="-59.4008"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="571.392" y="-89.9537"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="557.141" y="-26.8478"></text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-326.381,2.5887 -191.267,2.5887 -191.267,-106.023 -44.9819,-106.023 "/>
+    <polygon style="fill: #ffffff" points="-351.552,2.5887 -337.552,-2.2113 -323.552,2.5887 -337.552,7.3887 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-351.552,2.5887 -337.552,-2.2113 -323.552,2.5887 -337.552,7.3887 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-189.267" y="-55.7172"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-319.552" y="-1.4113"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="-48.9819" y="-110.023"></text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="33.3405" y="-417.094" width="194.8" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="33.3405" y="-417.094" width="194.8" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="130.74" y="-397.094">Kage</text>
+    <rect style="fill: #ffffff" x="33.3405" y="-389.094" width="194.8" height="68"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="33.3405" y="-389.094" width="194.8" height="68"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="36.3405" y="-375.894">-geracao: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="36.3405" y="-359.894">-conselheiro: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="36.3405" y="-343.894">-receptividade: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="36.3405" y="-327.894">-posicaoPolitica: String</text>
+    <rect style="fill: #ffffff" x="33.3405" y="-321.094" width="194.8" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="33.3405" y="-321.094" width="194.8" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="36.3405" y="-307.894">+administrar()</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-339.878,-209.918 -198.016,-209.918 -198.016,-106.023 -44.9819,-106.023 "/>
+    <polygon style="fill: #ffffff" points="-365.05,-209.918 -351.05,-214.718 -337.05,-209.918 -351.05,-205.118 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-365.05,-209.918 -351.05,-214.718 -337.05,-209.918 -351.05,-205.118 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-196.016" y="-161.971"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-333.05" y="-213.918"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="-48.9819" y="-110.023"></text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="82.0078,64.46 12.7129,64.46 12.7129,172.937 -67.1098,172.937 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-53.3459,164.937 -69.3459,172.937 -53.3459,180.937 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="78.0078" y="60.46">*</text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-51.582" y="168.937"> possui</text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-51.582" y="184.937">1</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 8; stroke: #000000" points="130.74,-300.087 130.74,-147.317 157.317,-147.317 157.317,6.74858 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="152.317,-5.89881 157.317,10.1012 162.317,-5.89881 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 8; stroke: #000000" points="313.965,-299.699 313.965,-147.123 157.317,-147.123 157.317,6.74858 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="152.317,-5.89881 157.317,10.1012 162.317,-5.89881 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-410.418,-722.846 -376.828,-722.846 -376.828,-723.343 -332.067,-723.343 "/>
+    <polygon style="fill: #ffffff" points="-435.59,-722.846 -421.59,-727.646 -407.59,-722.846 -421.59,-718.046 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-435.59,-722.846 -421.59,-727.646 -407.59,-722.846 -421.59,-718.046 "/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-248.835" y="-429.959" width="156.3" height="44"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-248.835" y="-429.959" width="156.3" height="44"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="-170.685" y="-414.759">&lt;&lt;abstract&gt;&gt;</text>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="-170.685" y="-393.959">Ordem</text>
+    <rect style="fill: #ffffff" x="-248.835" y="-385.959" width="156.3" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-248.835" y="-385.959" width="156.3" height="8"/>
+    <rect style="fill: #ffffff" x="-248.835" y="-377.959" width="156.3" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-248.835" y="-377.959" width="156.3" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-245.835" y="-364.759">+notifica(): String</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-73.2892,-393.959 -21.5954,-393.959 -21.5954,-359.094 32.3345,-359.094 "/>
+    <polygon style="fill: #ffffff" points="-73.2892,-401.959 -89.2892,-393.959 -73.2892,-385.959 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-73.2892,-401.959 -89.2892,-393.959 -73.2892,-385.959 "/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-213.563" y="-567.924" width="133.2" height="44"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-213.563" y="-567.924" width="133.2" height="44"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="-146.963" y="-552.724">&lt;&lt;abstract&gt;&gt;</text>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="-146.963" y="-531.924">Observador</text>
+    <rect style="fill: #ffffff" x="-213.563" y="-523.924" width="133.2" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-213.563" y="-523.924" width="133.2" height="8"/>
+    <rect style="fill: #ffffff" x="-213.563" y="-515.924" width="133.2" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-213.563" y="-515.924" width="133.2" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-210.563" y="-502.724">+ordem(): String</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-146.963,-586.16 -146.963,-624.13 -264.459,-624.13 -264.459,-664.336 "/>
+    <polygon style="fill: #ffffff" points="-154.963,-586.16 -146.963,-570.16 -138.963,-586.16 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-154.963,-586.16 -146.963,-570.16 -138.963,-586.16 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-146.963,-587.169 -146.963,-623.382 -82.8293,-623.382 -82.8293,-661.832 "/>
+    <polygon style="fill: #ffffff" points="-154.963,-587.169 -146.963,-571.169 -138.963,-587.169 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-154.963,-587.169 -146.963,-571.169 -138.963,-587.169 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-146.963,-587.169 -146.963,-622.506 95.8131,-622.506 95.8131,-660.079 "/>
+    <polygon style="fill: #ffffff" points="-154.963,-587.169 -146.963,-571.169 -138.963,-587.169 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-154.963,-587.169 -146.963,-571.169 -138.963,-587.169 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-146.963,-469.743 -146.963,-455.942 -170.685,-455.942 -170.685,-430.968 "/>
+    <polygon style="fill: #ffffff" points="-146.963,-494.915 -142.163,-480.915 -146.963,-466.915 -151.763,-480.915 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-146.963,-494.915 -142.163,-480.915 -146.963,-466.915 -151.763,-480.915 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="196.286,-727.088 394.645,-727.088 394.645,-334.708 366.173,-334.708 "/>
+    <polygon style="fill: #ffffff" points="171.114,-727.088 185.114,-731.888 199.114,-727.088 185.114,-722.288 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="171.114,-727.088 185.114,-731.888 199.114,-727.088 185.114,-722.288 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="11.075,-206.204 11.075,-269.567 -448.046,-269.567 -448.046,-344.102 "/>
+    <polygon style="fill: #ffffff" points="11.075,-181.032 6.27497,-195.032 11.075,-209.032 15.875,-195.032 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="11.075,-181.032 6.27497,-195.032 11.075,-209.032 15.875,-195.032 "/>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="622.494,-415.56 759.394,-415.56 771.394,-403.56 771.394,-365.56 622.494,-365.56 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="622.494,-415.56 759.394,-415.56 771.394,-403.56 771.394,-365.56 622.494,-365.56 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 0.5; stroke: #000000" points="759.394,-415.56 759.394,-403.56 771.394,-403.56 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="628.994" y="-392.41">
+      <tspan x="628.994" y="-392.41">Padrão Observador</tspan>
+      <tspan x="628.994" y="-376.41">Kage X Vila</tspan>
+    </text>
+  </g>
+</svg>
